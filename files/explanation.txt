@@ -1,0 +1,1 @@
+The system uses one form to collect both the student information and the enrollment information. When the user clicks Submit, JavaScript checks that all required fields are filled in. It then stores the values from both components in a single record object. That record is displayed in one panel, so the student's details appear together with their subject and enrollment status.
